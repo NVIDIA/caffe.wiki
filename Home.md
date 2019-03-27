@@ -4,7 +4,7 @@
 
 ## BVLC/caffe
 
-For official documentation, please visit http://caffe.berkeleyvision.org.
+For official documentation, please visit http://caffe.berkeleyvision.org..
 
 > The *official* documentation for Caffe is maintained and hosted by BVLC [here](http://caffe.berkeleyvision.org).
 This documentation is part of the Caffe source code repository and is meant to be an accurate reflection of the code.
